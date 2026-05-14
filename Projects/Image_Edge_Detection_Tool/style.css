@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: #f9fafb;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: #2563eb;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1450px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #60a5fa;
+    font-size: 42px;
+}
+
+p {
+    text-align: center;
+    color: #d1d5db;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.controls label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button, select {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+select {
+    background: #374151;
+}
+
+button:hover {
+    background: #059669;
+}
+
+#clearBtn {
+    background: #f59e0b;
+}
+
+#clearBtn:hover {
+    background: #d97706;
+}
+
+input[type="file"] {
+    background: #1f2937;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+input[type="range"] {
+    width: 150px;
+}
+
+.canvas-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.canvas-card {
+    background: #1f2937;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.canvas-card h2 {
+    font-size: 30px;
+}
+
+canvas {
+    max-width: 620px;
+    width: 100%;
+    border: 3px solid #4b5563;
+    background: black;
+    cursor: crosshair;
+}
+
+.info-panel {
+    max-width: 1250px;
+    margin: 30px auto;
+    background: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.info-panel h2 {
+    color: #60a5fa;
+}
+
+#shapeInfo {
+    text-align: left;
+    color: #e5e7eb;
+    line-height: 1.8;
+}

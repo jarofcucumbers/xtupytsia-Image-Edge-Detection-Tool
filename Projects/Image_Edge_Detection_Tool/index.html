@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Shape Detection Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="/" class="back-btn">Späť</a>
+
+<div class="container">
+    <h1>Shape Detection Studio</h1>
+
+    <p>
+        Interaktívny nástroj na detekciu hrán a analýzu geometrických tvarov.
+        Používateľ môže nahrať obrázok, aplikovať Sobelov filter, zvýrazniť hrany
+        a v režime Shape Inspector ručne označiť oblasť tvaru na analýzu.
+    </p>
+
+    <div class="controls">
+        <input type="file" id="imageInput" accept="image/*">
+
+        <label>
+            Threshold:
+            <input type="range" id="thresholdSlider" min="0" max="255" value="120">
+            <span id="thresholdValue">120</span>
+        </label>
+
+        <label>
+            <input type="checkbox" id="blurCheckbox" checked>
+            Gaussian Blur
+        </label>
+
+        <label>
+            Connect edges:
+            <input type="range" id="connectSlider" min="0" max="4" value="1">
+            <span id="connectValue">1</span>
+        </label>
+
+        <select id="modeSelect">
+            <option value="edge">Edge Detection</option>
+            <option value="overlay">Overlay Mode</option>
+            <option value="gx">Gradient X</option>
+            <option value="gy">Gradient Y</option>
+            <option value="inspect">Shape Inspector</option>
+        </select>
+
+        <button id="processBtn">Apply</button>
+        <button id="clearBtn">Clear Selection</button>
+        <button id="downloadBtn">Download Result</button>
+    </div>
+
+    <div class="canvas-wrapper">
+        <div class="canvas-card">
+            <h2>Original Image</h2>
+            <canvas id="originalCanvas"></canvas>
+        </div>
+
+        <div class="canvas-card">
+            <h2>Result</h2>
+            <canvas id="resultCanvas"></canvas>
+        </div>
+    </div>
+
+    <div class="info-panel">
+        <h2>Shape Inspector</h2>
+        <p id="shapeInfo">
+            Vyber režim <b>Shape Inspector</b>, potom myšou označ oblasť okolo konkrétnej figúry.
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
